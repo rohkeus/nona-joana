@@ -1,0 +1,28 @@
+# --- Python & Backend ---
+__pycache__/
+*.py[cod]
+.venv/
+env/
+venv/
+.env
+
+# --- Sensitive Files ---
+nona-joana-firebase-adminsdk-fbsvc-29fdadc313.json
+serviceAccountKey.json
+google-services.json
+GoogleService-Info.plist
+*.pem
+*.key
+
+# --- Flutter & Mobile ---
+/nona_joana_mobile/build/
+/nona_joana_mobile/.dart_tool/
+/nona_joana_mobile/.flutter-plugins
+/nona_joana_mobile/.flutter-plugins-dependencies
+/nona_joana_mobile/.pub-cache/
+/nona_joana_mobile/android/.gradle
+/nona_joana_mobile/os/
+/nona_joana_mobile/ios/.generated/
+
+# --- Mac OS System Files ---
+.DS_Store
